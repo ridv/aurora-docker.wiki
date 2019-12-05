@@ -47,6 +47,8 @@ Place the following contents in a file located at `~/.aurora/clusters.json`
 
 `$ alias aurora=$(pwd)/dist/kaurora.pex`
 
+* Note, this alias will only be in effect for the current terminal on which the command is run.
+
 ### Try a hello world job
 `$ aurora job create devcluster/www-data/prod/hello examples/jobs/hello_world.aurora`
 
