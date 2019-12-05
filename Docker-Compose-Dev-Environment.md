@@ -55,6 +55,6 @@ Note that the thermos observer has not been integrated into this environment yet
 
 ## Endpoints
 
-Aurora Scheduler: http://localhost:8081
-Mesos Master: http://localhost:5050
+* Aurora Scheduler: http://localhost:8081
+* Mesos Master: http://localhost:5050
 
