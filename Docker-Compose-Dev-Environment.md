@@ -1,3 +1,5 @@
+## Setting up the Scheduler development environment
+
 ### Setting up docker-compose
 
 Follow the instructions on the [Docker website](https://docs.docker.com/compose/install/)
