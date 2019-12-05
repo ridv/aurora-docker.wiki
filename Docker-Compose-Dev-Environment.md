@@ -4,7 +4,7 @@ Follow the instructions on the [Docker website](https://docs.docker.com/compose/
 
 ### Set up the compose file
 
-Copy the docker-compose dev yaml config file to the root of an Apache Aurora repository.
+Copy the docker-compose development yaml config file to the root of an Apache Aurora repository.
 
 `$ wget https://raw.githubusercontent.com/ridv/aurora-docker/master/docker-compose/dev/docker-compose.yml`
 
@@ -14,8 +14,8 @@ Copy the docker-compose dev yaml config file to the root of an Apache Aurora rep
 
 ### Bring up local cluster
 
-`$ docker-compose up -d` to bring the cluster in the background.
-`$ docker-compose up` to stream all logs to the console.
+* `$ docker-compose up -d` to bring the cluster in the background.
+* `$ docker-compose up` to stream all logs to the console.
 
 ### Updating containers
 
